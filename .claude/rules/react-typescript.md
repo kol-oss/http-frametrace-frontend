@@ -18,3 +18,4 @@ paths:
 - Keep files small and named by responsibility (`ScenarioForm`, `TimelineView`, `runApi`, `simulationConfig.schema`).
 - Avoid premature abstraction; extract shared UI/hooks only after a real repeated pattern appears.
 - Keep comments rare and useful; prefer clear names and types.
+- Separate logical blocks with a blank line when it improves scanning; put a blank line before a comment that introduces a new block.
