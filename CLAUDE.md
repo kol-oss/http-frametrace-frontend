@@ -22,8 +22,15 @@ Key spec areas for frontend work:
 - Schemas/mappings: `../http-frametrace-specs/docs/contracts/schemas/`, `../http-frametrace-specs/docs/data-mappings/`
 - Architecture/NFRs: `../http-frametrace-specs/docs/architecture/`
 
-## Repo-local instructions
+## Repo-local agentic config
 
-- This file is the entrypoint for repo-level agent instructions.
-- If this repo adds `.claude/rules/`, `.claude/skills/`, or `.claude/agents/`, those are repo-local and must complement (not override) canonical specs.
-- Keep repo-local rules focused on frontend implementation concerns (structure, tooling, tests, code style). Product/contract decisions belong in `http-frametrace-specs`.
+- `.claude/rules/` — frontend engineering rules (React/TS, architecture, API contract, UI state, testing, a11y, security). These complement, not override, canonical specs.
+- `.claude/skills/` — reusable workflows (feature delivery, spec delta, API integration, timeline UI, import/export, UI testing).
+- `.claude/agents/` — narrow reviewers (spec compliance, UI/accessibility).
+- `.mcp.json` — project MCP config (Serena for semantic TS/React navigation; Playwright MCP for browser/UI verification).
+
+## Working conventions
+
+- Keep changes small and traceable to spec IDs.
+- Use project-defined commands for lint/typecheck/test/build when present; prefer deterministic tests and fixtures.
+- Do not commit secrets or `.env` files; never store auth tokens in logs or client-side code.
