@@ -1,18 +1,19 @@
-# http-frametrace-frontend — Agent Instructions
+﻿# http-frametrace-frontend — Agent Instructions
 
-Frontend (React SPA) for `http-frametrace`. This file is the tool-agnostic agent entry point.
+Frontend (React SPA) for `http-frametrace`. Tool-agnostic entry point.
 
 ## Source of truth
 
-- Canonical specs: `../http-frametrace-specs/` (see `../http-frametrace-specs/docs/index.md`).
+- Canonical specs: `../http-frametrace-specs/` (`docs/index.md`).
 - Canonical workflow: `../http-frametrace-specs/docs/engineering/agentic-workflow.md`.
+- Invariants: `../http-frametrace-specs/docs/engineering/invariants.md`.
 - This repo implements specs; it does not redefine product requirements/contracts.
 
 ## Before non-trivial work
 
-1. Read relevant spec IDs/docs (FR/AC/NFR/ADR), `functional-requirements/cross-cutting.md`, contracts/schemas, data mappings.
-2. Run a spec-delta gate: if request is missing/conflicting/spec-changing, propose spec delta in `http-frametrace-specs` first. Do not invent behavior.
-3. Plan smallest viable slice with components/files/state/API changes, IDs, and verification.
+1. Read the Task Brief / Runtime Handoff (if provided) and relevant spec IDs (FR/AC/NFR/ADR), cross-cutting rules, contracts/schemas, data mappings.
+2. Run spec-delta gate: if request is missing/conflicting/spec-changing, create/update spec delta in `http-frametrace-specs` first. Do not invent behavior.
+3. Make a small implementation plan (components/files/state/API changes, IDs, checks, risks).
 
 ## Working rules
 
@@ -24,10 +25,10 @@ Frontend (React SPA) for `http-frametrace`. This file is the tool-agnostic agent
 
 ## Verification (DoD)
 
-- Lint/typecheck pass (project-defined commands).
+- Project lint/typecheck pass.
 - Relevant unit/component tests pass; e2e/Playwright for critical flows when applicable.
 - Contract/schema/mapping impact checked when applicable.
-- Report: spec IDs covered, files changed, checks run, gaps/manual checks.
+- Report: spec IDs covered, files changed, checks run, gaps/risks/manual checks.
 
 ## Tool adapters
 

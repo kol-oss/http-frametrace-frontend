@@ -1,15 +1,12 @@
-# http-frametrace-frontend
+﻿# http-frametrace-frontend
 
-Frontend (React SPA) for `http-frametrace`.
+Claude adapter. Canonical instructions: `AGENTS.md`.
 
-Use `AGENTS.md` as the canonical tool-agnostic instruction set. This file is a Claude adapter.
+## Read first
 
-## Source of truth
-
-- Specs: `../http-frametrace-specs/docs/index.md`
-- Workflow/DoD: `../http-frametrace-specs/docs/engineering/agentic-workflow.md`
-
-Before changing UI flows/API usage/data handling: read relevant spec IDs, run spec-delta gate, then implement.
+- `AGENTS.md`
+- `../http-frametrace-specs/docs/index.md`
+- `../http-frametrace-specs/docs/engineering/agentic-workflow.md`
 
 ## Repo-local Claude config
 
@@ -18,8 +15,6 @@ Before changing UI flows/API usage/data handling: read relevant spec IDs, run sp
 - `.claude/agents/` — read-only reviewers.
 - `.mcp.json` — Serena MCP + Playwright MCP (when available).
 
-## Working conventions
+## Working rule
 
-- Keep changes small and traceable to spec IDs.
-- Use project-defined lint/typecheck/test/build commands when present.
-- Do not commit secrets or `.env` files.
+Before non-trivial changes: get Task Brief/Runtime Handoff if available, identify spec IDs, run spec-delta gate, plan smallest slice, implement, verify, report evidence.
