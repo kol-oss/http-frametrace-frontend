@@ -8,6 +8,8 @@ paths:
 
 # React / TypeScript Rules
 
+- Workflow gate: follow `../http-frametrace-specs/docs/engineering/agentic-workflow.md` (spec delta before behavior/contract changes; verification evidence before done).
+
 - Prefer TypeScript with strict typing; avoid `any`. Use `unknown` + narrowing when type is not known.
 - Keep components functional and focused. Separate view components from data/state orchestration where complexity grows.
 - Props and public function signatures must be explicitly typed. Exported API/types should be named and stable.

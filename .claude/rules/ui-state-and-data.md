@@ -1,5 +1,7 @@
 # UI State and Data Rules
 
+- Workflow gate: follow `../http-frametrace-specs/docs/engineering/agentic-workflow.md` (spec delta before behavior/contract changes; verification evidence before done).
+
 - Keep UI state explicit: loading, empty, success, error, and disabled states must be intentional and visible.
 - Run controls must reflect canonical run lifecycle (queued/running/succeeded/failed/canceled). Do not allow actions disallowed by spec (e.g. cancel only while queued).
 - Use a single source of truth for server data (API response/cache). Do not duplicate it in multiple local states that can drift.

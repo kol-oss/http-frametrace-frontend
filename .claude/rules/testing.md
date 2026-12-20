@@ -11,6 +11,8 @@ paths:
 
 # Frontend Testing Rules
 
+- Workflow gate: follow `../http-frametrace-specs/docs/engineering/agentic-workflow.md` (spec delta before behavior/contract changes; verification evidence before done).
+
 - Follow `../http-frametrace-specs/docs/engineering/testing-strategy.md` and relevant frontend FR acceptance criteria.
 - Prefer deterministic tests with fixed fixtures for scenario configs, run states, timeline events, and metrics.
 - Unit/component tests (Testing Library style): assert visible behavior and accessibility roles/labels, not implementation internals.

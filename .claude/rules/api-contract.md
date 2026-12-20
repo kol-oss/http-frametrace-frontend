@@ -9,6 +9,8 @@ paths:
 
 # API Contract Rules (Frontend)
 
+- Workflow gate: follow `../http-frametrace-specs/docs/engineering/agentic-workflow.md` (spec delta before behavior/contract changes; verification evidence before done).
+
 - Treat `../http-frametrace-specs/docs/contracts/openapi.yaml` and `../http-frametrace-specs/docs/contracts/schemas/*.schema.json` as canonical.
 - API client types must follow canonical field names/shapes (`snake_case`, ISO-8601 UTC timestamps, canonical error shape).
 - Handle responses by contract, not by ad-hoc assumptions: validation 400, unauthenticated 401, ownership/hidden 404 or policy-defined 403, state conflict 409.

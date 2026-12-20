@@ -1,5 +1,7 @@
 # Frontend Security and Privacy Rules
 
+- Workflow gate: follow `../http-frametrace-specs/docs/engineering/agentic-workflow.md` (spec delta before behavior/contract changes; verification evidence before done).
+
 - Follow specs: `../http-frametrace-specs/docs/engineering/security-and-privacy.md` and relevant auth/capture/export FRs.
 - Auth uses OIDC/session flow defined by specs; do not implement local password auth.
 - Never store access/refresh/session tokens in localStorage/sessionStorage or logs. Prefer HttpOnly cookie session managed by backend.

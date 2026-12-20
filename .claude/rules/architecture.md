@@ -1,5 +1,7 @@
 # Frontend Architecture Rules
 
+- Workflow gate: follow `../http-frametrace-specs/docs/engineering/agentic-workflow.md` (spec delta before behavior/contract changes; verification evidence before done).
+
 - Follow specs/ADRs as canonical product/architecture decisions; frontend implements the UI contract, not new behavior.
 - Prefer a feature-oriented structure as code grows (adapt to actual repo):
   - `src/app/` — app bootstrap, routing, providers.
